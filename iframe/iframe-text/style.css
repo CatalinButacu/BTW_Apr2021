@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css?family=Luckiest+Guy&amp;display=swap");
+@import url("../../vendor/luckiest-guy/font.css");
 body,
 html {
  background-color: white;
