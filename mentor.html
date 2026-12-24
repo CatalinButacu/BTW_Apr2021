@@ -55,20 +55,7 @@
   <link rel="stylesheet" href="css/style2.css">
   <link rel="stylesheet" href="css/stylum.css">
   <link rel='stylesheet' href='css/all.min.css'>
-<script>
-
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-
-(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-
-m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
-
-
-ga('create', 'UA-2675985-10', 'auto');  
-ga('send', 'pageview');
-</script></head>
+</head>
 
 <body class="hide-header slow-header">
   <!-- loading -->
@@ -106,11 +93,6 @@ ga('send', 'pageview');
                     <li style="text-align: center;">
                       <span class="nav-link-wrap">
                         <a data-href-title="" href="#">
-                          <picture class="img-overlay">
-                            <source srcset="images/website/nav/order.jpg" type="image/jpeg">
-                            <img src="data:image/png;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
-                              data-src="images/website/nav/order.jpg" alt="" loading="lazy">
-                          </picture>
                           <span class="nav-item-title">BEST Training Weekend - BTW</span>
                         </a><br>
                         <span class="nav-item-text" style="padding: 0 5% 0 5%;">Scopul acestui eveniment este
@@ -447,7 +429,7 @@ ga('send', 'pageview');
             </div>
           </li>
           <li class="header-icon-wrap blog-icon">
-            <a href="https://www.bestis.ro/blog/"><span class="header-icon">Blog</span></a>
+            <a href="https://www.bestis.ro/"><span class="header-icon">Blog</span></a>
 
           </li>
           <li class="header-icon-wrap">
@@ -1232,87 +1214,6 @@ ga('send', 'pageview');
 
 
 
-  <div class="cookie-law">
-    <div class="cookie-law-text-wrap">
-      <span class="cookie-law-headline">This website use cookies.&nbsp;</span>
-      <span class="cookie-law-text">
-        We use cookies for internal purposes only to help us to provide you with a better user experience. &nbsp;<a
-          class="cookie-law-link" href="cookie-policy.html">Cookie policy</a>
-      </span>
-    </div>
-    <div class="cookie-law-button-wrapper">
-      <span class="cookie-law-button cookie-law-button-decline">Decline</span>
-      <span class="cookie-law-button cookie-law-button-accept">Accept</span>
-    </div>
-
-    <script>
-      var buttonAllow = document.querySelector('.cookie-law-button-accept');
-      var buttonDecline = document.querySelector('.cookie-law-button-decline');
-
-      function removeScript() {
-        document.querySelector('.cookie-law').parentNode.removeChild(document.querySelector('.cookie-law'));
-      }
-
-      function ses(data) {
-        $.ajax({
-          url: '../site-parts/session-cookies.php',
-          type: 'POST',
-          datatype: 'json',
-          data: data,
-          success: function (data) {
-            if (parseInt(data) === 0) {
-              // return and do nothing
-              document.querySelector('.cookie-law').classList.remove('is-visible');
-              return false;
-            } else if (parseInt(data) === 1) {
-              // return and load script for google analytics
-              document.querySelector('.cookie-law').classList.remove('is-visible');
-
-              (function (i, s, o, g, r, a, m) {
-                i['GoogleAnalyticsObject'] = r;
-                i[r] = i[r] || function () {
-                  (i[r].q = i[r].q || []).push(arguments)
-                }, i[r].l = 1 * new Date();
-                a = s.createElement(o),
-                  m = s.getElementsByTagName(o)[0];
-                a.async = 1;
-                a.src = g;
-                m.parentNode.insertBefore(a, m)
-              })(window, document, 'script', 'http://www.google-analytics.com/analytics.js', 'ga');
-
-              ga('create', 'UA-8128067-1', 'auto');
-              ga('set', 'anonymizeIp', true);
-              ga('send', 'pageview');
-            } else {
-              // return the coockie policy popup and do not load any script
-              if (localStorage.getItem("page")) {
-                document.querySelector('.cookie-law').classList.add('is-visible');
-              } else {
-                setTimeout(function () {
-                  document.querySelector('.cookie-law').classList.add('is-visible');
-                }, 3000);
-              }
-            }
-          }
-        });
-      }
-
-      ses({
-        "action": "none"
-      });
-      buttonDecline.addEventListener('click', function () {
-        ses({
-          "action": "decline"
-        });
-      });
-      buttonAllow.addEventListener('click', function () {
-        ses({
-          "action": "agree"
-        });
-      });
-    </script>
-
-  </div>
   <script src="js/jquery-3.1.1.min.js"></script>
   <script>document.getElementsByTagName("html")[0].className += " js";</script>
   <script src="js/bluebird.min.js"></script>
@@ -1320,14 +1221,10 @@ ga('send', 'pageview');
   <script src="js/plugins/ScrollMagic.min.js"></script>
   <script src="js/plugins/animation.gsap.min.js"></script>
   <script src="js/plugins/vivus.min.js"></script>
-  <script src="js/plugins/scrollspy.bootstrap.min.js"></script>
   <script src="js/plugins/slick.min.js"></script>
   <script src="js/pages-js/index.js"></script>
   <script src="js/pages-js/order-form.js" defer></script>
   <script src="js/pages-js/all-pages.js"></script>
-  <script src="js/timer.js"></script>
-  <script src="scriptum.js"></script>
-  <script src="js/util2.js"></script> <!-- util functions included in the CodyHouse framework -->
   <script src="js/main2.js"></script>
 </body>
 
